@@ -32,15 +32,18 @@ reg_form.addEventListener("submit", (e) => {
   } else if (!email.value.includes(".com")) {
     alert("Email format can be match");
     email.focus();
-  } else if (mobile.value.length <= 0 || mobile.value.length > 10) {
+  } 
+  else if (mobile.value.length <= 0 || mobile.value.length > 10) {
     alert("Mobile Number Is Required");
     mobile.focus();
-  } else if (course.value == "select course") // console.log(course.value);
-
-  {
+  } 
+  else if (course.value == "select course") 
+    {
+    console.log(course.value);
     alert("Select Course From List");
     course.focus();
-  } else {
+  } 
+  else {
     alert("Form Succesfully Sumbit");
     window.location.href = "lec_12_Login.html";
   }
