@@ -32,7 +32,6 @@
     <p class="para">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Facilis, officia.</p>
     <p class="para">ipsum dolor sit amet, consectetur adipisicing elit. Facilis, officia.</p>
 
-
     <script>
 
         //  1.) Method 1 getElementById();
@@ -48,9 +47,10 @@
         // console.dir(Class);
 
         //  3.) Method 3 getElementsByTagName();
-        // let Tag = document.getElementsByTagName("div")[0].innerHTML=" <h4> This is a Div Tag </h4>";
+        let Tag = document.getElementsByTagName("div");
+        Tag[0].innerText="<h4> This is a Div Tag </h4>";
         // document.getElementById("mainid").innerHTML=" <h4> This is a Div Tag </h4>" ;
-        // console.log(Tag); 
+        console.log(Tag); 
         //  console.dir(Tag);
 
         //  4.) Method 4 querySelector(); Acsess by Class Id Tag etc..And Select First Element  
@@ -60,9 +60,9 @@
         // console.dir(Query);
 
         //  5.) Method 5 querySelectorAll(); Acsess by Class Id Tag etc..And Select All Element Using Array
-        let QyeryAll = document.querySelectorAll(".para")[5].innerHTML = "This is a Rohan Paragraph";
+        // let QyeryAll = document.querySelectorAll(".para")[5].innerHTML = "This is a Rohan Paragraph";
         // document.getElementsByClassName("para")[1].innerHTML = "This is a Rohan Paragraph";
-        console.log(QyeryAll);
+        // console.log(QyeryAll);
         // console.dir(QyeryAll);
     </script>
 </body>
